@@ -165,6 +165,7 @@ h3{font-weight:500 !important}
 .btn-soft:hover,.chip:hover{background:rgba(126,208,224,.38) !important;color:#2e2a26 !important}
 .glass.tint{background:rgba(126,208,224,.55) !important;color:#2e2a26 !important}
 .glass.tint:hover{background:rgba(126,208,224,.7) !important}
+@media (max-width:720px){.story-photos{height:440px !important}.story-photos img:first-child{height:340px !important}.story-photos img:nth-child(2){height:220px !important}.story-pillars{grid-template-columns:1fr !important;gap:18px !important}}
 body{margin:0}
 body{margin:0}
 .ft-link{color:#353535;text-decoration:none;display:inline-flex;align-items:center;min-height:36px;transition:color .2s}
@@ -300,18 +301,41 @@ body{margin:0}
 <svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="display: block; width: 100%; height: 80px"><path d="M0 40 C 240 0, 480 80, 720 40 S 1200 0, 1440 40 L1440 80 L0 80 Z" fill="#e8f6f9"></path></svg>
 <section style="background: #e8f6f9; padding: 72px 24px 112px">
 <div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 64px; align-items: center">
-<div style="position: relative; height: 520px">
-<div style="position: absolute; left: 0; top: 0; width: 72%; height: 400px; background: #d7e8e7; border-radius: 48% 52% 44% 56% / 52% 40% 60% 48%; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; color: #3e5453; font-size: 14px; letter-spacing: .08em">[PHOTO: the salon interior, natural light]</div>
-<div style="position: absolute; right: 0; bottom: 0; width: 52%; height: 280px; background: #c9dcdb; border: 8px solid #e8f6f9; border-radius: 56% 44% 50% 50% / 46% 54% 46% 54%; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; color: #3e5453; font-size: 14px; letter-spacing: .08em">[PHOTO: stylist at work]</div>
+<div class="story-photos" style="position: relative; height: 560px">
+<img src="assets/service-styling.jpg" alt="A guest's twisted updo in front of the Pure Hair product wall" loading="lazy" style="position: absolute; left: 0; top: 0; width: 70%; height: 440px; object-fit: cover; object-position: center 40%; border-radius: 200px 200px 28px 28px; box-shadow: 0 30px 60px -34px rgba(46,42,38,.45)">
+<img src="assets/ig-blonde-layers.jpg" alt="Soft blonde layers finished at Pure Hair" loading="lazy" style="position: absolute; right: 0; bottom: 0; width: 46%; height: 300px; object-fit: cover; border: 8px solid #e8f6f9; border-radius: 28px; box-shadow: 0 24px 48px -28px rgba(46,42,38,.45)">
+<div style="position: absolute; left: 6%; bottom: 28px; padding: 14px 20px; border-radius: 20px; background: rgba(255,255,255,.82); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 12px 30px -18px rgba(46,42,38,.4)"><div style="font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-size: 30px; font-weight: 700; color: #8a7967; line-height: 1">Dec 2011</div><div style="font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #54483c; margin-top: 6px">Founded by Kate Cibor</div></div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 22px">
 <div style="font-size: 13px; letter-spacing: .24em; text-transform: uppercase; color: #6b5d4f">Our story</div>
-<h2 style="margin: 0; font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.08">Rooted in care<br>since 2011</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.8; font-weight: 300">Pure Hair is a family owned boutique salon in the heart of Bloomfield Township, Michigan. We are committed to a service that brings health and beauty together for hair, skin and nails.</p>
-<p style="margin: 0; font-size: 18px; line-height: 1.8; font-weight: 300">Our educated team is passionate and dedicated, with more than 25 years of industry experience. Whether your hair needs rebuilding or simply care, we start with what it needs to be healthy.</p>
-<a href="contact.html" style="font-size: 15px; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 44px">Visit the salon <svg width="22" height="10" viewBox="0 0 22 10" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h20M16 1l4 4-4 4"></path></svg></a>
+<h2 style="margin: 0; font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.08">Rooted in care<br><em>since 2011</em></h2>
+<p style="margin: 0; font-size: 21px; line-height: 1.55; font-weight: 500; color: #54483c; max-width: 30em">Founded by Kate Cibor on the belief that beauty and wellness go hand in hand.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; font-weight: 300; max-width: 32em">An independently owned boutique salon in Bloomfield Township, offering a personalized approach to hair care, scalp wellness and beauty.</p>
+<div class="story-pillars" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; padding-top: 22px; margin-top: 4px; border-top: 1px solid rgba(138,121,103,.22)">
+<div class="story-pillar" style="display: flex; flex-direction: column; gap: 10px">
+<div style="width: 44px; height: 44px; border-radius: 50%; background: rgba(126,208,224,.35); display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#54483c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 1 4 17.5z"></path><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 0 1.5-1.5z"></path></svg></div>
+<div style="font-size: 16px; font-weight: 600; letter-spacing: .04em; color: #353535">Always learning</div>
+<div style="font-size: 15px; line-height: 1.55; font-weight: 300; color: #4a4a4a">A team dedicated to continued education.</div>
+</div>
+<div class="story-pillar" style="display: flex; flex-direction: column; gap: 10px">
+<div style="width: 44px; height: 44px; border-radius: 50%; background: rgba(126,208,224,.35); display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#54483c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="7" r="2.6"></circle><circle cx="6" cy="17" r="2.6"></circle><path d="M8.2 8.4 20 17M8.2 15.6 20 7"></path></svg></div>
+<div style="font-size: 16px; font-weight: 600; letter-spacing: .04em; color: #353535">Expert craft</div>
+<div style="font-size: 15px; line-height: 1.55; font-weight: 300; color: #4a4a4a">Exceptional craftsmanship in every service.</div>
+</div>
+<div class="story-pillar" style="display: flex; flex-direction: column; gap: 10px">
+<div style="width: 44px; height: 44px; border-radius: 50%; background: rgba(126,208,224,.35); display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#54483c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg></div>
+<div style="font-size: 16px; font-weight: 600; letter-spacing: .04em; color: #353535">Truly cared for</div>
+<div style="font-size: 15px; line-height: 1.55; font-weight: 300; color: #4a4a4a">Every guest welcomed, valued and cared for.</div>
 </div>
 </div>
+</div>
+</div>
+<figure style="max-width: 860px; margin: 88px auto 0; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 18px">
+<svg width="44" height="34" viewBox="0 0 44 34" aria-hidden="true" fill="#7ed0e0"><path d="M0 34V20C0 9 6 2 17 0l2 5C12 7 9 12 9 17h9v17zM25 34V20C25 9 31 2 42 0l2 5c-7 2-10 7-10 12h9v17z"></path></svg>
+<blockquote style="margin: 0; font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.2; font-weight: 300; color: #8a7967; text-transform: uppercase; letter-spacing: .04em">True luxury is found<br><strong style="font-weight: 700">in the details.</strong></blockquote>
+<figcaption style="font-size: 17px; line-height: 1.75; font-weight: 300; max-width: 40em; color: #4a4a4a">The time we take to listen, the products we thoughtfully select, the expertise behind every service and the relationships we build. All to help you look and feel your best while protecting the health and integrity of your hair.</figcaption>
+<a href="contact.html" class="btn-soft">Visit the salon</a>
+</figure>
 </section>
 <svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="display: block; width: 100%; height: 80px; background: #e8f6f9"><path d="M0 40 C 240 80, 480 0, 720 40 S 1200 80, 1440 40 L1440 80 L0 80 Z" fill="#f8f8f8"></path></svg>
 
