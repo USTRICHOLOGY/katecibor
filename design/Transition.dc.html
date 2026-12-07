@@ -15,8 +15,8 @@ body{margin:0}
 .pt.idle{visibility:hidden}
 .pt-frost{position:absolute;inset:0;opacity:0;background:rgba(248,248,248,.35);-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);will-change:opacity}
 .pt-glow{position:absolute;left:-6%;right:-6%;bottom:0;height:150%}
-.pt-bar{position:absolute;bottom:0;transform-origin:50% 100%;transform:scaleY(0);will-change:transform;filter:blur(30px);background:linear-gradient(0deg,#7fbfbd 0%,#9fd1cf 16%,#b0dad9 32%,#d9efee 50%,#ffffff 66%,#eef1f1 82%,rgba(248,248,248,0) 100%)}
-.pt-veil{position:absolute;inset:0;opacity:0;will-change:opacity,-webkit-mask-position,mask-position;background:radial-gradient(120% 90% at 50% 110%,#b0dad9 0%,#d6eeed 38%,#f6fafa 70%,#f8f8f8 100%)}
+.pt-bar{position:absolute;bottom:0;transform-origin:50% 100%;transform:scaleY(0);will-change:transform;filter:blur(30px);background:linear-gradient(0deg,#5fbfd3 0%,#9adbe8 16%,#7ed0e0 32%,#d5f0f5 50%,#ffffff 66%,#eef1f1 82%,rgba(248,248,248,0) 100%)}
+.pt-veil{position:absolute;inset:0;opacity:0;will-change:opacity,-webkit-mask-position,mask-position;background:radial-gradient(120% 90% at 50% 110%,#7ed0e0 0%,#d5f0f5 38%,#f5fbfc 70%,#f8f8f8 100%)}
 .pt-mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);opacity:0;will-change:opacity}
 .pt-mark img{display:block;height:96px;width:auto}
 .pt.out .pt-frost{animation:ptFade 1s ease forwards}
@@ -34,9 +34,9 @@ body{margin:0}
 @keyframes barDown{from{transform:scaleY(1)}to{transform:scaleY(0)}}
 @keyframes ptRecede{from{-webkit-mask-position:0 100%;mask-position:0 100%}to{-webkit-mask-position:0 0;mask-position:0 0}}
 .wr-layer{position:fixed;inset:0;z-index:190;pointer-events:none;overflow:hidden}
-.wr-ring{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;border:1.5px solid rgba(111,180,178,.85);box-shadow:0 0 12px rgba(176,218,217,.55),inset 0 0 8px rgba(255,255,255,.6);opacity:.9;transform:scale(.2);animation:wrRing .9s cubic-bezier(.2,.7,.3,1) forwards;will-change:transform,opacity}
-.wr-ring.r2{border-color:rgba(176,218,217,.6);animation-duration:1.25s;animation-delay:.12s;opacity:0}
-.wr-dot{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95),rgba(176,218,217,.5) 60%,rgba(176,218,217,0) 72%);animation:wrDot .5s ease-out forwards}
+.wr-ring{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;border:1.5px solid rgba(111,180,178,.85);box-shadow:0 0 12px rgba(126,208,224,.55),inset 0 0 8px rgba(255,255,255,.6);opacity:.9;transform:scale(.2);animation:wrRing .9s cubic-bezier(.2,.7,.3,1) forwards;will-change:transform,opacity}
+.wr-ring.r2{border-color:rgba(126,208,224,.6);animation-duration:1.25s;animation-delay:.12s;opacity:0}
+.wr-dot{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95),rgba(126,208,224,.5) 60%,rgba(126,208,224,0) 72%);animation:wrDot .5s ease-out forwards}
 .wsh-wrap{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none;z-index:3}
 .wsh{position:absolute;top:-20%;bottom:-20%;left:0;width:75%;pointer-events:none;background:linear-gradient(105deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.18) 30%,rgba(255,255,255,.6) 48%,rgba(236,250,249,.5) 54%,rgba(255,255,255,.12) 70%,rgba(255,255,255,0) 100%);filter:blur(1px);transform:translateX(-120%) skewX(-12deg);animation:wshSweep 1.25s cubic-bezier(.45,.05,.35,1) forwards}
 @keyframes wrRing{0%{transform:scale(.2);opacity:.95}100%{transform:scale(5.5);opacity:0}}

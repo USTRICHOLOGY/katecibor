@@ -10,63 +10,63 @@
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#f8f8f8;color:#353535;font-family:'Jost',system-ui,sans-serif}
-a{color:#2f6f6d}a:hover{color:#1f4f4d}
+body{margin:0;background:#f8f8f8;color:#353535;font-family:'Neutraface Display','Josefin Sans',sans-serif}
+a{color:#6b5d4f}a:hover{color:#54483c}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;background:#353535;color:#f8f8f8;text-decoration:none;font-size:15px;letter-spacing:.04em;transition:background .25s}
-.btn:hover{background:#1f4f4d;color:#fff}
+.btn:hover{background:#54483c;color:#fff}
 .btn-soft{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;background:transparent;border:1px solid #353535;color:#353535;text-decoration:none;font-size:15px;letter-spacing:.04em;transition:all .25s}
-.btn-soft:hover{background:#b0dad9;border-color:#b0dad9;color:#353535}
-.menu-btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid #cfe3e2;background:#fff;color:#353535;font:500 14px 'Jost',sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
-.menu-btn:hover{background:#b0dad9;border-color:#b0dad9}
-.btn,.btn-soft,.chip{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border:0 !important;border-radius:999px;font:600 17px/1 -apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif !important;letter-spacing:-.01em !important;text-decoration:none;cursor:pointer;box-shadow:none;transition:transform .3s cubic-bezier(.2,.8,.2,1),background .25s !important}
-.btn{background:#b0dad9 !important;color:#1f3b3a !important}
-.btn:hover{background:#9fd0ce !important;color:#1f3b3a !important}
-.btn-soft,.chip{background:rgba(47,111,109,.1) !important;color:#2f6f6d !important}
-.btn-soft:hover,.chip:hover{background:rgba(47,111,109,.17) !important;color:#1f4f4d !important}
+.btn-soft:hover{background:#7ed0e0;border-color:#7ed0e0;color:#353535}
+.menu-btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid #d2eff4;background:#fff;color:#353535;font:500 14px 'Neutraface Display','Josefin Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.menu-btn:hover{background:#7ed0e0;border-color:#7ed0e0}
+.btn,.btn-soft,.chip{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border:0 !important;border-radius:999px;font:600 17px/1 'Neutraface Display','Josefin Sans',sans-serif !important;letter-spacing:-.01em !important;text-decoration:none;cursor:pointer;box-shadow:none;transition:transform .3s cubic-bezier(.2,.8,.2,1),background .25s !important}
+.btn{background:#7ed0e0 !important;color:#2e2a26 !important}
+.btn:hover{background:#6cc6d8 !important;color:#2e2a26 !important}
+.btn-soft,.chip{background:rgba(138,121,103,.1) !important;color:#6b5d4f !important}
+.btn-soft:hover,.chip:hover{background:rgba(138,121,103,.17) !important;color:#54483c !important}
 .chip{min-height:44px;padding:0 18px;font-size:15px !important;font-weight:500 !important}
 .btn:active,.btn-soft:active,.chip:active{transform:scale(.97)}
-.glass,.menu-btn{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border:0 !important;border-radius:999px;color:#14302f !important;text-decoration:none;cursor:pointer;font:600 17px/1 -apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif !important;letter-spacing:-.01em !important;text-transform:none !important;background:rgba(255,255,255,.4) !important;-webkit-backdrop-filter:blur(18px) saturate(180%) brightness(1.06);backdrop-filter:blur(18px) saturate(180%) brightness(1.06);box-shadow:inset 0 1px 1px rgba(255,255,255,.85),inset 0 -1px 1px rgba(255,255,255,.3),0 10px 30px rgba(20,48,47,.14),0 1px 3px rgba(20,48,47,.1);transition:transform .45s cubic-bezier(.2,.9,.25,1.25),background .3s,box-shadow .3s}
+.glass,.menu-btn{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border:0 !important;border-radius:999px;color:#2e2a26 !important;text-decoration:none;cursor:pointer;font:600 17px/1 'Neutraface Display','Josefin Sans',sans-serif !important;letter-spacing:-.01em !important;text-transform:none !important;background:rgba(255,255,255,.4) !important;-webkit-backdrop-filter:blur(18px) saturate(180%) brightness(1.06);backdrop-filter:blur(18px) saturate(180%) brightness(1.06);box-shadow:inset 0 1px 1px rgba(255,255,255,.85),inset 0 -1px 1px rgba(255,255,255,.3),0 10px 30px rgba(46,42,38,.14),0 1px 3px rgba(46,42,38,.1);transition:transform .45s cubic-bezier(.2,.9,.25,1.25),background .3s,box-shadow .3s}
 .glass::before,.menu-btn::before,.bar::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(140deg,rgba(255,255,255,.95),rgba(255,255,255,.15) 35%,rgba(255,255,255,.05) 60%,rgba(255,255,255,.65));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 .glass::after,.menu-btn::after{content:"";position:absolute;left:12%;right:12%;top:2px;height:45%;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0));pointer-events:none;z-index:-1}
-.glass.tint{background:rgba(120,190,188,.45) !important;color:#0f2c2b !important}
+.glass.tint{background:rgba(126,208,224,.45) !important;color:#2e2a26 !important}
 .glass:hover,.menu-btn:hover{background:rgba(255,255,255,.55) !important;transform:scale(1.03)}
-.glass.tint:hover{background:rgba(120,190,188,.58) !important}
-.glass:active,.menu-btn:active{transform:scale(1.07);box-shadow:inset 0 1px 1px rgba(255,255,255,.9),0 0 0 6px rgba(176,218,217,.28),0 14px 36px rgba(20,48,47,.18)}
-.bar{position:relative;background:rgba(255,255,255,.42);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);box-shadow:inset 0 1px 1px rgba(255,255,255,.85),0 12px 40px rgba(20,48,47,.12),0 1px 3px rgba(20,48,47,.08)}
-.bar-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:#2f6f6d;color:#fff;text-decoration:none;font:600 15px/1 -apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif;transition:background .25s,transform .3s}
-.bar-cta:hover{background:#1f4f4d;color:#fff}
+.glass.tint:hover{background:rgba(126,208,224,.58) !important}
+.glass:active,.menu-btn:active{transform:scale(1.07);box-shadow:inset 0 1px 1px rgba(255,255,255,.9),0 0 0 6px rgba(126,208,224,.28),0 14px 36px rgba(46,42,38,.18)}
+.bar{position:relative;background:rgba(255,255,255,.42);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);box-shadow:inset 0 1px 1px rgba(255,255,255,.85),0 12px 40px rgba(46,42,38,.12),0 1px 3px rgba(46,42,38,.08)}
+.bar-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:#6b5d4f;color:#fff;text-decoration:none;font:600 15px/1 'Neutraface Display','Josefin Sans',sans-serif;transition:background .25s,transform .3s}
+.bar-cta:hover{background:#54483c;color:#fff}
 .bar-cta:active{transform:scale(.96)}
-.bar-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:#353535;font:600 15px/1 -apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif;cursor:pointer;transition:background .2s}
+.bar-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:#353535;font:600 15px/1 'Neutraface Display','Josefin Sans',sans-serif;cursor:pointer;transition:background .2s}
 .bar-btn:hover{background:rgba(53,53,53,.07)}
 .mbar{display:none}
 @media (max-width:720px){
-.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:6px;padding:6px;border-radius:999px;background:rgba(255,255,255,.58);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);box-shadow:inset 0 1px 1px rgba(255,255,255,.9),0 14px 40px rgba(20,48,47,.2),0 1px 3px rgba(20,48,47,.1)}
-.mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;border-radius:999px;color:#14302f;text-decoration:none;font:600 15px/1 -apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif;transition:background .2s,transform .2s}
-.mbar a:active{transform:scale(.96);background:rgba(47,111,109,.1)}
-.mbar a.mbar-book{background:#2f6f6d;color:#fff}
+.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:6px;padding:6px;border-radius:999px;background:rgba(255,255,255,.58);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);box-shadow:inset 0 1px 1px rgba(255,255,255,.9),0 14px 40px rgba(46,42,38,.2),0 1px 3px rgba(46,42,38,.1)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;border-radius:999px;color:#2e2a26;text-decoration:none;font:600 15px/1 'Neutraface Display','Josefin Sans',sans-serif;transition:background .2s,transform .2s}
+.mbar a:active{transform:scale(.96);background:rgba(138,121,103,.1)}
+.mbar a.mbar-book{background:#6b5d4f;color:#fff}
 .mbar-space{height:84px}
 }
-.pt-arrive{position:fixed;inset:0;z-index:199;pointer-events:none;will-change:-webkit-mask-position,mask-position;background:radial-gradient(120% 90% at 50% 110%,#b0dad9 0%,#d6eeed 38%,#f6fafa 70%,#f8f8f8 100%);-webkit-mask-image:linear-gradient(180deg,transparent 0%,transparent 38%,#000 62%,#000 100%);mask-image:linear-gradient(180deg,transparent 0%,transparent 38%,#000 62%,#000 100%);-webkit-mask-size:100% 260%;mask-size:100% 260%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:0 100%;mask-position:0 100%;animation:ptRecede 1.7s cubic-bezier(.6,0,.25,1) .55s forwards,ptGone 0s linear 2.35s forwards}
+.pt-arrive{position:fixed;inset:0;z-index:199;pointer-events:none;will-change:-webkit-mask-position,mask-position;background:radial-gradient(120% 90% at 50% 110%,#7ed0e0 0%,#d5f0f5 38%,#f5fbfc 70%,#f8f8f8 100%);-webkit-mask-image:linear-gradient(180deg,transparent 0%,transparent 38%,#000 62%,#000 100%);mask-image:linear-gradient(180deg,transparent 0%,transparent 38%,#000 62%,#000 100%);-webkit-mask-size:100% 260%;mask-size:100% 260%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:0 100%;mask-position:0 100%;animation:ptRecede 1.7s cubic-bezier(.6,0,.25,1) .55s forwards,ptGone 0s linear 2.35s forwards}
 .pt-arrive img{position:absolute;left:50%;top:50%;height:96px;width:auto;transform:translate(-50%,-50%);animation:ptMarkOut .7s ease .45s forwards}
 @keyframes ptRecede{to{-webkit-mask-position:0 0;mask-position:0 0}}
 @keyframes ptGone{to{visibility:hidden}}
 @keyframes ptMarkOut{to{opacity:0;filter:blur(8px);transform:translate(-50%,-46%)}}
 @media (prefers-reduced-motion:reduce){.pt-arrive{display:none}}
-.frost{position:relative;isolation:isolate;background:linear-gradient(160deg,rgba(255,255,255,.82),rgba(246,249,249,.58));-webkit-backdrop-filter:blur(26px) saturate(160%);backdrop-filter:blur(26px) saturate(160%);box-shadow:inset 1.5px 1.5px 1px rgba(255,255,255,.95),inset -1.5px -1.5px 2px rgba(53,53,53,.10),inset 0 -10px 22px rgba(53,53,53,.035),inset 0 8px 18px rgba(255,255,255,.5),0 1px 2px rgba(20,48,47,.06),0 22px 44px -14px rgba(20,48,47,.22);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.frost{position:relative;isolation:isolate;background:linear-gradient(160deg,rgba(255,255,255,.82),rgba(246,249,249,.58));-webkit-backdrop-filter:blur(26px) saturate(160%);backdrop-filter:blur(26px) saturate(160%);box-shadow:inset 1.5px 1.5px 1px rgba(255,255,255,.95),inset -1.5px -1.5px 2px rgba(53,53,53,.10),inset 0 -10px 22px rgba(53,53,53,.035),inset 0 8px 18px rgba(255,255,255,.5),0 1px 2px rgba(46,42,38,.06),0 22px 44px -14px rgba(46,42,38,.22);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
 .frost::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:linear-gradient(145deg,#fff,rgba(255,255,255,.25) 38%,rgba(170,182,182,.35) 70%,rgba(110,122,122,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2}
 .frost::after{content:"";position:absolute;left:6%;right:30%;top:0;height:38%;border-radius:inherit;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0));pointer-events:none;z-index:-1}
-.frost.lift:hover{transform:translateY(-4px);box-shadow:inset 1.5px 1.5px 1px rgba(255,255,255,.95),inset -1.5px -1.5px 2px rgba(53,53,53,.10),inset 0 -10px 22px rgba(53,53,53,.035),inset 0 8px 18px rgba(255,255,255,.5),0 2px 4px rgba(20,48,47,.06),0 30px 56px -16px rgba(20,48,47,.28)}
-.ambient{position:absolute;inset:0;z-index:-1;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 78%,transparent 100%),linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 78%,transparent 100%),linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-composite:intersect;background:radial-gradient(38% 48% at 14% 32%,rgba(176,218,217,.6),rgba(176,218,217,0) 70%),radial-gradient(34% 44% at 86% 70%,rgba(176,218,217,.5),rgba(176,218,217,0) 70%),radial-gradient(30% 40% at 55% 8%,rgba(201,188,176,.28),rgba(201,188,176,0) 70%)}
+.frost.lift:hover{transform:translateY(-4px);box-shadow:inset 1.5px 1.5px 1px rgba(255,255,255,.95),inset -1.5px -1.5px 2px rgba(53,53,53,.10),inset 0 -10px 22px rgba(53,53,53,.035),inset 0 8px 18px rgba(255,255,255,.5),0 2px 4px rgba(46,42,38,.06),0 30px 56px -16px rgba(46,42,38,.28)}
+.ambient{position:absolute;inset:0;z-index:-1;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 78%,transparent 100%),linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 78%,transparent 100%),linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-composite:intersect;background:radial-gradient(38% 48% at 14% 32%,rgba(126,208,224,.6),rgba(126,208,224,0) 70%),radial-gradient(34% 44% at 86% 70%,rgba(126,208,224,.5),rgba(126,208,224,0) 70%),radial-gradient(30% 40% at 55% 8%,rgba(201,188,176,.28),rgba(201,188,176,0) 70%)}
 @media (prefers-reduced-transparency:reduce){.frost{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
-.btn:focus-visible,.btn-soft:focus-visible,.chip:focus-visible,.glass:focus-visible,.menu-btn:focus-visible,.bar-cta:focus-visible,.bar-btn:focus-visible{outline:2px solid #2f6f6d;outline-offset:3px}
-@media (prefers-reduced-transparency:reduce){.glass,.menu-btn,.bar{background:#fff !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}.glass.tint{background:#b0dad9 !important}}
-@media (prefers-contrast:more){.glass,.menu-btn,.bar{background:#fff !important;box-shadow:0 0 0 1.5px #353535 !important}.btn-soft,.chip{box-shadow:inset 0 0 0 1.5px #2f6f6d !important}}
-.nav-big{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,6vw,72px);line-height:1.1;color:#353535;text-decoration:none;display:inline-block;transition:color .2s,transform .3s}
-.nav-big:hover{color:#2f6f6d;transform:translateX(8px)}
-.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:#fff;border:1px solid #dfe9e8;color:#353535;text-decoration:none;font-size:15px}
-.chip:hover{background:#b0dad9;border-color:#b0dad9;color:#353535}
+.btn:focus-visible,.btn-soft:focus-visible,.chip:focus-visible,.glass:focus-visible,.menu-btn:focus-visible,.bar-cta:focus-visible,.bar-btn:focus-visible{outline:2px solid #6b5d4f;outline-offset:3px}
+@media (prefers-reduced-transparency:reduce){.glass,.menu-btn,.bar{background:#fff !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}.glass.tint{background:#7ed0e0 !important}}
+@media (prefers-contrast:more){.glass,.menu-btn,.bar{background:#fff !important;box-shadow:0 0 0 1.5px #353535 !important}.btn-soft,.chip{box-shadow:inset 0 0 0 1.5px #6b5d4f !important}}
+.nav-big{font-family:'Neutraface Display','Josefin Sans',sans-serif;font-size:clamp(40px,6vw,72px);line-height:1.1;color:#353535;text-decoration:none;display:inline-block;transition:color .2s,transform .3s}
+.nav-big:hover{color:#6b5d4f;transform:translateX(8px)}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:#fff;border:1px solid #e4ecee;color:#353535;text-decoration:none;font-size:15px}
+.chip:hover{background:#7ed0e0;border-color:#7ed0e0;color:#353535}
 .row{transition:background .25s}
 .row:hover{background:#f1f8f8}
 .wf .s{flex:1;background-image:repeating-linear-gradient(180deg,rgba(255,255,255,0) 0 22px,rgba(255,255,255,.8) 22px 30px,rgba(255,255,255,0) 30px 64px,rgba(255,255,255,.35) 64px 92px,rgba(255,255,255,0) 92px 160px);background-size:100% 160px;animation:wfA var(--flow,1.8s) linear infinite;opacity:.85;border-radius:0 0 45% 45%}
@@ -100,16 +100,28 @@ section[style*="padding: 64px 24px 72px"]{padding-top:36px !important}
 }
 @media (prefers-reduced-motion:reduce){.wf *{animation:none !important}}
 
-.svc-cat{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:48px;align-items:stretch;padding-top:40px;border-top:1px solid #dfe9e8}
-.svc-photo{display:block;width:100%;height:100%;min-height:440px;max-height:620px;object-fit:cover;border-radius:28px;background:#dcebea;box-shadow:0 22px 44px -26px rgba(47,111,109,.45)}
+.svc-cat{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:48px;align-items:stretch;padding-top:40px;border-top:1px solid #e4ecee}
+.svc-photo{display:block;width:100%;height:100%;min-height:440px;max-height:620px;object-fit:cover;border-radius:28px;background:#dbf2f6;box-shadow:0 22px 44px -26px rgba(138,121,103,.45)}
 .svc-cat.flip{grid-template-columns:1fr minmax(260px,360px)}
 .svc-cat.flip .svc-photo{order:2}
 .svc-cat.stack{grid-template-columns:1fr;gap:28px}
 .svc-photo.wide{grid-column:1/-1;order:0;width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:3/1;object-fit:cover;object-position:center 36%!important;border-radius:28px}
 @media (max-width:720px){.svc-cat,.svc-cat.flip{grid-template-columns:1fr;gap:24px}.svc-cat.flip .svc-photo{order:0}.svc-photo{height:auto;min-height:0;aspect-ratio:4/5;max-height:460px}.svc-photo.wide{aspect-ratio:2/1;max-height:none}}
+
+/* Pure Hair brand standards, Dec 2026 */
+h1,h2{font-family:'Neutraface Display','Josefin Sans',sans-serif !important;font-weight:700 !important;text-transform:uppercase;letter-spacing:.03em !important;color:#8a7967 !important;line-height:1.08 !important}
+h1 em,h2 em{font-style:normal !important;font-weight:300 !important;color:#8a7967 !important}
+h3{font-weight:500 !important}
+.btn,.btn-soft,.chip,.glass,.menu-btn,.bar-cta,.bar-btn,.mbar a,.mapcard .go,.social{font-family:'Neutraface Display','Josefin Sans',sans-serif !important;font-weight:500 !important;text-transform:uppercase !important;letter-spacing:.08em !important;font-size:15px !important}
+.btn,.bar-cta,.mapcard .go,.mbar a.mbar-book{background:#8a7967 !important;color:#fff !important}
+.btn:hover,.bar-cta:hover,.mapcard:hover .go{background:#76675a !important;color:#fff !important}
+.btn-soft,.chip{background:rgba(126,208,224,.22) !important;color:#2e2a26 !important}
+.btn-soft:hover,.chip:hover{background:rgba(126,208,224,.38) !important;color:#2e2a26 !important}
+.glass.tint{background:rgba(126,208,224,.55) !important;color:#2e2a26 !important}
+.glass.tint:hover{background:rgba(126,208,224,.7) !important}
 </style>
 </helmet>
-<div style="width: 100%; min-height: 100vh; background: #f8f8f8; color: #353535; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden">
+<div style="width: 100%; min-height: 100vh; background: #f8f8f8; color: #353535; font-family: 'Neutraface Display','Josefin Sans',sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden">
 
 <div class="pt-arrive" aria-hidden="true"><img src="/_blob/ec7fe47f07b85e408d351a4770f5a2e1" alt=""></div>
 <header style="position: sticky; top: 0; z-index: 20; padding: 12px 16px 0; pointer-events: none">
@@ -142,8 +154,8 @@ section[style*="padding: 64px 24px 72px"]{padding-top:36px !important}
 
 <section style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 56px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 24px">
-<div style="font-size: 13px; letter-spacing: .24em; text-transform: uppercase; color: #2f6f6d">The service menu</div>
-<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(48px, 6vw, 84px); line-height: 1.02">Health first,<br><em style="color: #2f6f6d">beauty follows.</em></h1>
+<div style="font-size: 13px; letter-spacing: .24em; text-transform: uppercase; color: #6b5d4f">The service menu</div>
+<h1 style="margin: 0; font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-weight: 400; font-size: clamp(48px, 6vw, 84px); line-height: 1.02">Health first,<br><em style="color: #6b5d4f">beauty follows.</em></h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.7; font-weight: 300; max-width: 30em">Every service begins with a conversation about your hair, your scalp and your goals. We specialize in reconstructing damaged hair, caring for the scalp it grows from, and keeping both healthy.</p>
 <div class="chip-row" style="display: flex; flex-wrap: wrap; gap: 10px">
 <a class="chip" href="#cuts">Cuts</a><a class="chip" href="#color">Color</a><a class="chip" href="#extensions">Halo extensions</a><a class="chip" href="#styling">Styling</a><a class="chip" href="#scalp">Scalp care</a><a class="chip" href="#treatments">Treatments</a><a class="chip" href="#nails">Nails &amp; threading</a><a class="chip" href="#products">Products</a>
@@ -156,14 +168,14 @@ section[style*="padding: 64px 24px 72px"]{padding-top:36px !important}
 <div id="{{cat.id}}" class="svc-cat {{cat.side}}">
 <img class="svc-photo {{cat.frame}}" src="{{cat.img}}" alt="{{cat.photo}}" loading="lazy" style="object-position: {{cat.pos}}">
 <div style="display: flex; flex-direction: column; gap: 14px; min-width: 0">
-<div style="font-family: 'Cormorant Garamond', serif; font-size: 22px; color: #2f6f6d">{{cat.num}}</div>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(36px, 4vw, 52px); line-height: 1.05">{{cat.name}}</h2>
+<div style="font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-size: 22px; color: #6b5d4f">{{cat.num}}</div>
+<h2 style="margin: 0; font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-weight: 400; font-size: clamp(36px, 4vw, 52px); line-height: 1.05">{{cat.name}}</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.7; font-weight: 300; color: #4a4a4a; max-width: 40em">{{cat.blurb}}</p>
 <div style="display: flex; flex-direction: column; margin-top: 6px">
 <sc-for list="{{cat.items}}" as="it" hint-placeholder-count="3">
 <div class="row" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; padding: 22px 16px; border-bottom: 1px solid #e6eeee; border-radius: 12px">
 <div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 260px">
-<div style="font-family: 'Cormorant Garamond', serif; font-size: 28px; line-height: 1.15">{{it.name}}</div>
+<div style="font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-size: 28px; line-height: 1.15">{{it.name}}</div>
 <div style="font-size: 16px; line-height: 1.6; font-weight: 300; color: #4a4a4a">{{it.desc}}</div>
 </div>
 <div style="font-size: 15px; letter-spacing: .06em; color: #353535; white-space: nowrap">[PRICE] · [TIME]</div>
@@ -179,7 +191,7 @@ section[style*="padding: 64px 24px 72px"]{padding-top:36px !important}
 <div class="ambient" aria-hidden="true"></div>
 <div class="frost" style="max-width: 1240px; margin: 0 auto; border-radius: 48px; padding: 56px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 12px; max-width: 620px">
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(34px, 3.8vw, 50px); line-height: 1.08">Planning a wedding?</h2>
+<h2 style="margin: 0; font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-weight: 400; font-size: clamp(34px, 3.8vw, 50px); line-height: 1.08">Planning a wedding?</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.7; font-weight: 300">We style the bride and the whole party. Tell us your date and party size and we will put together a plan.</p>
 </div>
 <a href="Contact.dc.html" class="btn">Ask about wedding parties</a>
@@ -190,15 +202,15 @@ section[style*="padding: 64px 24px 72px"]{padding-top:36px !important}
 <div class="ambient" aria-hidden="true"></div>
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 720px">
-<div style="font-size: 13px; letter-spacing: .24em; text-transform: uppercase; color: #2f6f6d">Products</div>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.08">Take the salon home</h2>
+<div style="font-size: 13px; letter-spacing: .24em; text-transform: uppercase; color: #6b5d4f">Products</div>
+<h2 style="margin: 0; font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.08">Take the salon home</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.7; font-weight: 300">Your stylist will recommend the right products for your hair. Ask about your instant, personalized Kérastase Fusio-Dose treatment.</p>
 </div>
 <div class="prod-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
 <sc-for list="{{brands}}" as="b" hint-placeholder-count="15">
 <div class="frost lift" style="display: flex; flex-direction: column; gap: 12px; padding: 14px; border-radius: 30px">
-<div style="height: 120px; border-radius: 16px; background: #e6f1f0; display: flex; align-items: center; justify-content: center; color: #3e5453; font-size: 12px; letter-spacing: .08em">[PRODUCT PHOTO]</div>
-<div style="font-family: 'Cormorant Garamond', serif; font-size: 22px; text-align: center">{{b}}</div>
+<div style="height: 120px; border-radius: 16px; background: #e8f6f9; display: flex; align-items: center; justify-content: center; color: #3e5453; font-size: 12px; letter-spacing: .08em">[PRODUCT PHOTO]</div>
+<div style="font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-size: 22px; text-align: center">{{b}}</div>
 </div>
 </sc-for>
 </div>
@@ -206,7 +218,7 @@ section[style*="padding: 64px 24px 72px"]{padding-top:36px !important}
 </section>
 
 <section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 20px">
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 60px)">Not sure where to start?</h2>
+<h2 style="margin: 0; font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 60px)">Not sure where to start?</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.7; font-weight: 300; max-width: 34em">Book a consultation and we will look at your hair together, then build a plan.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
 <a href="Contact.dc.html" class="btn">Request appointment</a>
