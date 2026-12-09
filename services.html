@@ -107,7 +107,7 @@ section[style*="padding: 64px 24px 72px"]{padding-top:36px !important}
 .svc-cat.flip .svc-photo{order:2}
 .svc-cat.stack{grid-template-columns:1fr;gap:28px}
 .svc-photo.wide{grid-column:1/-1;order:0;width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:3/1;object-fit:cover;object-position:center 36%!important;border-radius:28px}
-@media (max-width:720px){.svc-cat,.svc-cat.flip{grid-template-columns:1fr;gap:24px}.svc-cat.flip .svc-photo{order:0}.svc-photo{height:auto;min-height:0;aspect-ratio:4/5;max-height:460px}.svc-photo.wide{aspect-ratio:2/1;max-height:none}}
+@media (max-width:720px){.svc-cat,.svc-cat.flip{grid-template-columns:1fr;gap:24px}.svc-cat.flip .svc-photo{order:0}.svc-photo{height:auto;min-height:0;aspect-ratio:1/1;max-height:340px}.svc-photo.wide{aspect-ratio:2/1;max-height:none}}
 
 /* Pure Hair brand standards, Dec 2026 */
 h1,h2{font-family:'Neutraface Display','Josefin Sans',sans-serif !important;font-weight:700 !important;text-transform:uppercase;letter-spacing:.03em !important;color:#8a7967 !important;line-height:1.08 !important}
@@ -120,6 +120,7 @@ h3{font-weight:500 !important}
 .btn-soft:hover,.chip:hover{background:rgba(126,208,224,.38) !important;color:#2e2a26 !important}
 .glass.tint{background:rgba(126,208,224,.55) !important;color:#2e2a26 !important}
 .glass.tint:hover{background:rgba(126,208,224,.7) !important}
+@media (max-width:720px){.prod-grid [style*="height: 120px"]{height:72px !important}}
 body{margin:0}
 .ft-link{color:#353535;text-decoration:none;display:inline-flex;align-items:center;min-height:36px;transition:color .2s}
 .ft-link:hover{color:#6b5d4f}
@@ -151,6 +152,7 @@ h3{font-weight:500 !important}
 .btn-soft:hover,.chip:hover{background:rgba(126,208,224,.38) !important;color:#2e2a26 !important}
 .glass.tint{background:rgba(126,208,224,.55) !important;color:#2e2a26 !important}
 .glass.tint:hover{background:rgba(126,208,224,.7) !important}
+@media (max-width:720px){.ft-grid{grid-template-columns:1fr 1fr !important;gap:28px 20px !important}.ft-grid>div:first-child,.ft-grid>div:last-child{grid-column:1/-1}}
 body{margin:0}
 .pt{position:fixed;inset:0;z-index:200;pointer-events:none;overflow:hidden;contain:strict}
 .pt.block{pointer-events:auto;cursor:progress}
@@ -314,7 +316,7 @@ body{margin:0}
 <h2 style="margin: 0; font-family: 'Neutraface Display','Josefin Sans',sans-serif; font-weight: 400; font-size: clamp(40px, 5.2vw, 72px); line-height: 1.02; max-width: 12em">Your hair deserves<br><em style="color: #6b5d4f">a moment of calm.</em></h2>
 <a href="contact.html" class="glass ft-cta">Request appointment</a>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; padding-top: 40px; border-top: 1px solid #e4ecee">
+<div class="ft-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; padding-top: 40px; border-top: 1px solid #e4ecee">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <img src="assets/logo.png" alt="Pure Hair logo" style="height: 64px; width: auto; align-self: flex-start; mix-blend-mode: multiply">
 <div style="font-size: 16px; line-height: 1.7; font-weight: 300; max-width: 18em">A family owned boutique hair and scalp spa in Bloomfield Township, Michigan. Est. 2011.</div>
